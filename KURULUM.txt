@@ -1,0 +1,3 @@
+AKTİVA V6.1 — Düz dosya düzeni
+ZIP içindeki tüm dosyaları, klasör oluşturmadan, GitHub yayın ana dizinine yükleyin. Eski klasörler kalabilir. index.html değişmelidir. ZIP dosyasını yüklemeyin.
+Bu sürüm V6 modellerini korur, iPhone üzerinden yüklemeyi kolaylaştırmak için dosya yollarını düzleştirir. Gerçek iPhone testi yapılmadı.
